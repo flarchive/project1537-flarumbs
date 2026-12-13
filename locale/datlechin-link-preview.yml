@@ -1,0 +1,62 @@
+datlechin-link-preview:
+
+  admin:
+
+    sections:
+      appearance_label: "Izgled"
+      appearance_description: "Kako izgledaju kartice pregleda i gdje se otvaraju njihovi linkovi."
+      behaviour_label: "Ponašanje"
+      behaviour_description: "Odaberite koji linkovi u objavi dobijaju pregled."
+      performance_label: "Performanse"
+      performance_description: "Kako se pregledi učitavaju i koliko dugo se čuvaju u kešu."
+      filtering_label: "Filtriranje"
+      filtering_description: "Odaberite koje web stranice mogu dobiti pregled. Unesite jednu stranicu po redu ili ih odvojite zarezima. Domena obuhvata i svoje poddomene, a * zamjenjuje jedan dio naziva domene, npr. *.primjer.ba."
+
+    settings:
+      open_links_in_new_tab_label: "Otvaraj linkove u novoj kartici"
+      open_links_in_new_tab_help: "Odnosi se na linkove prema drugim web stranicama. Linkovi prema ovoj platformi uvijek se otvaraju u istoj kartici."
+
+      google_favicon_fallback_label: "Koristi Google kao rezervni izvor ikona stranica"
+      google_favicon_fallback_help: "Koristi Googleovu uslugu ikona kada web stranica nema vlastitu ikonu. Google tada može vidjeti na koje stranice vaši korisnici postavljaju linkove."
+
+      preview_internal_links_label: "Prikazuj pregled linkova prema ovoj platformi"
+      preview_internal_links_help: "Linkovi prema temama, korisnicima, oznakama i drugim stranicama ove platforme dobijaju pregled iz baze podataka. Korisnici vide samo ono za šta imaju dozvolu."
+
+      skip_media_links_label: "Preskoči linkove prema medijskim datotekama"
+      skip_media_links_help: "Ne prikazuj pregled za linkove prema slikama, audio i video datotekama."
+
+      max_previews_per_post_label: "Broj pregleda po objavi"
+      max_previews_per_post_help: "Linkovi nakon ovog broja prikazuju se kao obični linkovi."
+
+      enable_batch_requests_label: "Preuzimaj preglede grupno"
+      enable_batch_requests_help: "Preglede na stranici traži zajedno, umjesto posebnim zahtjevom za svaki link. Isključite ovu opciju samo ako proxy ili firewall ispred platforme blokira te zahtjeve."
+
+      cache_time_label: "Trajanje keš memorije (minute)"
+      cache_time_help: "Koliko dugo se pregled čuva u kešu prije nego što se stranica ponovo preuzme. Postavite 0 da isključite keširanje."
+
+      allowlist_label: "Dozvoljene web stranice"
+      allowlist_help: "Ako je popunjeno, pregled dobijaju samo linkovi prema ovim stranicama."
+      allowlist_placeholder: "docs.example.com, *.wikipedia.org"
+
+      blocklist_label: "Blokirane web stranice"
+      blocklist_help: "Linkovi prema ovim stranicama nikad ne dobijaju pregled, čak ni ako su među dozvoljenim stranicama."
+      blocklist_placeholder: "example.com, news.example.org/sponsored"
+
+  forum:
+
+    loading: "Učitavanje pregleda"
+
+    # The facts a card built from the database lists under its title. Only the
+    # counted ones need a string: the rest carry their own text or a date.
+    meta:
+      replies: "{count, plural, one {# odgovor} few {# odgovora} other {# odgovora}}"
+      posts: "{count, plural, one {# objava} few {# objave} other {# objava}}"
+      discussions: "{count, plural, one {# tema} few {# teme} other {# tema}}"
+
+    # Shown only when something on the forum is counting clicks. Both the number
+    # and the decision that it is worth showing come from that extension.
+    clicks: "{count, plural, one {# klik} few {# klika} other {# klikova}}"
+
+    settings:
+      hide_link_previews_label: "Sakrij preglede linkova"
+      hide_link_previews_help: "Prikazuj linkove kao obične linkove umjesto kartica pregleda."
